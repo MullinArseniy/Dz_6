@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dz_Tumakov", "Dz_Tumakov\Dz_Tumakov.csproj", "{90B4D38A-2FD3-44E0-9243-878106D7C270}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dz_Latypova", "Dz_Latypova\Dz_Latypova.csproj", "{354D7669-6FF8-4D67-8A92-91278D840A41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90B4D38A-2FD3-44E0-9243-878106D7C270}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90B4D38A-2FD3-44E0-9243-878106D7C270}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90B4D38A-2FD3-44E0-9243-878106D7C270}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90B4D38A-2FD3-44E0-9243-878106D7C270}.Release|Any CPU.Build.0 = Release|Any CPU
+		{354D7669-6FF8-4D67-8A92-91278D840A41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{354D7669-6FF8-4D67-8A92-91278D840A41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{354D7669-6FF8-4D67-8A92-91278D840A41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{354D7669-6FF8-4D67-8A92-91278D840A41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AB7AA320-874D-4A2D-AD3A-7D765F4E8499}
+	EndGlobalSection
+EndGlobal
